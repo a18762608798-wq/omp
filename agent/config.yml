@@ -18,8 +18,9 @@ mnemopi:
   scoping: global
   autoRecall: true
   autoRetain: true
-  embeddingModel: qwen3-embedding:8b
+  embeddingModel: kalm-embedding-gemma3-12b:q8_0
   embeddingApiUrl: http://127.0.0.1:11434/v1
+  embeddingQueryPrefix: "Instruct: Given a query, retrieve documents that answer the query \nQuery: "
 disabledProviders:
   - ollama
   - lm-studio
